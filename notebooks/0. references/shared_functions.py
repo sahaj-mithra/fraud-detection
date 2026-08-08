@@ -1,30 +1,3 @@
-#!/usr/bin/env python
-# coding: utf-8
-
-# (shared_functions)=
-# # Shared functions
-# 
-# This notebook contains functions which are commonly reused in the book, for loading and saving data, fitting and assessing prediction models, or plotting results. 
-# 
-# The notebook can be downloaded from GitHub with
-# 
-# ```
-# !curl -O https://raw.githubusercontent.com/Fraud-Detection-Handbook/fraud-detection-handbook/main/Chapter_References/shared_functions.ipynb
-# 
-# ```
-# 
-# The notebook can be included in other notebooks using
-# 
-# ```
-# %run shared_functions
-# ```
-# 
-# 
-
-# ##  General imports
-
-# In[ ]:
-
 
 # General
 import os
